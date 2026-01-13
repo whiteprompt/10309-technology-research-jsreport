@@ -10,7 +10,7 @@
     "dev": "dotenv -- serverless offline --httpPort 4500 --lambdaPort 4502"
   },
   "dependencies": {
-    "aws-sdk": "2.435.0",
+    "aws-sdk": "2.1693.0",
     "chrome-aws-lambda": "2.0.2",
     "googleapis": "^51.0.0",
     "jsreport": "^2.8.0",
